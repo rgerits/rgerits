@@ -61,18 +61,13 @@ class Ronald extends User
     {
         return collect([
             [
-                'companyName' => 'Taghopper',
-                'role' => 'Owner / developer',
-                'current' => true,
-            ],
-            [    
-                'companyName' => 'Somnius International',
-                'role' => 'Owner',
+                'companyName' => 'Purple Logic',
+                'role' => 'Owner / founder',
                 'current' => true,
             ],
             [
-                'companyName' => 'Gerits Consultancy',
-                'role' => 'Owner',
+                'companyName' => 'Taghopper',
+                'role' => 'Owner / developer',
                 'current' => false,
             ],
             [
