@@ -1,4 +1,7 @@
-## Certifications:
+## Certifications
+
+![Google Cloud Certified - Cloud Digital Leader](https://img.shields.io/badge/Google_Cloud_Certified-Cloud_Digital_Leader-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+
 - Laravel Certified! :)
 - Vue Certification: **pending!**
 
